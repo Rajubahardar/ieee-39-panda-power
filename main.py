@@ -358,9 +358,9 @@ def main() -> None:
     sweep_df = run_hosting_capacity_sweep()
     n1_df = run_n1_contingency_scan(net_base)
 
-    slide1 = OUTPUT_DIR / "01_linkedin_hero_slide.png"
-    slide2 = OUTPUT_DIR / "02_linkedin_hosting_slide.png"
-    slide3 = OUTPUT_DIR / "03_linkedin_n1_slide.png"
+    slide1 = OUTPUT_DIR / "01.png"
+    slide2 = OUTPUT_DIR / "02.png"
+    slide3 = OUTPUT_DIR / "03.png"
     post_txt = OUTPUT_DIR / "LINKEDIN_POST.txt"
 
     plot_hero_slide(net_base, net_res, net_mit, slide1)
@@ -380,3 +380,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
