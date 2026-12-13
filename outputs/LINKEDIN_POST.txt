@@ -1,0 +1,19 @@
+High solar & wind penetration creates a quiet reliability challenge on transmission grids: midday overvoltage.
+
+When midday demand dips while utility-scale renewables inject power across 345 kV corridors, reverse power flows and line charging push bus voltages past the 1.05 p.u. statutory ceiling—risking protection trips and equipment stress.
+
+To quantify this and test reactive power mitigation, I built an automated AC power flow and N-1 contingency study on the IEEE 39-Bus New England 345 kV benchmark system using Python and pandapower:
+
+Key Results from the Simulation:
+1. Midday Overvoltage Surge: At 65% system load with 1,980 MW of added renewable generation across 9 corridors, peak bus voltage jumped from 1.0572 p.u. to 1.0576 p.u.—pushing 3 of 39 buses above the 1.05 p.u. limit.
+2. Inductive Reactive Mitigation: Deploying targeted inductive shunt compensation (55 Mvar across overvoltage corridors) pulled peak system voltage back down to 1.0420 p.u.—restoring 100% of the grid (0 violations) inside [0.95, 1.05] p.u. and unlocking over 2,700 MW of clean-energy hosting capacity.
+3. N-1 Security Screening: Sweeping all 34 single-line outages identified critical radial/corridor bottlenecks (led by Bus 21 – Bus 22) where single contingencies trigger islanding or severe voltage deviations.
+
+Swipe through the charts below to see the topological hotspot map, the 39-bus voltage recovery profile, and the N-1 vulnerability ranking.
+
+Built with: Python | pandapower | NumPy | Pandas | Matplotlib
+Benchmark: IEEE 39-Bus New England Test System (Athay et al., 1979)
+
+#PowerSystems #ElectricalEngineering #SmartGrid #RenewableEnergy #GridIntegration #Python #EnergyTransition #PowerFlow
+
+Code & Simulation Files: https://github.com/Rajubahardar/ieee-39-panda-power
