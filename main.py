@@ -366,7 +366,7 @@ def main() -> None:
     plot_hero_slide(net_base, net_res, net_mit, slide1)
     plot_hosting_capacity_slide(sweep_df, slide2)
     plot_n1_slide(n1_df, slide3)
-    write_linkedin_post(net_base, net_res, net_mit, n1_df, post_txt)
+    # LINKEDIN_POST.txt generation disabled
 
     sweep_df.to_csv(OUTPUT_DIR / "hosting_capacity_results.csv", index=False)
     n1_df.to_csv(OUTPUT_DIR / "n1_contingency_ranking.csv", index=False)
@@ -375,9 +375,10 @@ def main() -> None:
     print(f"  1. {slide1.name}")
     print(f"  2. {slide2.name}")
     print(f"  3. {slide3.name}")
-    print(f"  4. {post_txt.name}")
+    
 
 
 if __name__ == "__main__":
     main()
+
 
